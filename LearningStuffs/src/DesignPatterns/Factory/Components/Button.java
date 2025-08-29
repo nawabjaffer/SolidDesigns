@@ -1,0 +1,7 @@
+package DesignPatterns.Factory.Components;
+
+public interface Button {
+
+    void render();
+    void onClick();
+}

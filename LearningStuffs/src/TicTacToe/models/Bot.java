@@ -15,4 +15,8 @@ public class Bot extends Player {
         this.botPlayingStrategy = BotPlayingStrategyFactory.getStrategy(BotDifficultyLevel.EASY);
     }
 
+    @Override
+    public Move makeMove(Board board) {
+        return new Move();
+    }
 }
