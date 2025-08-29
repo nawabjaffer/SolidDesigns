@@ -2,7 +2,7 @@ package TicTacToe.models;
 
 public class Symbol {
 
-    private Character symbol;
+    private final Character symbol;
 
     public Symbol (Character symbol) {
         this.symbol = symbol;
